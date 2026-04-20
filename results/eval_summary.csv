@@ -1,0 +1,8 @@
+rank,model,accuracy,halluc_resist,avg_latency_ms,speed_score,final_score,passed,failed,errors,total
+1,LLaMA 4 Scout 17B (Groq),98.0,100.0,388.0,99.99,99.0,49,1,0,50
+2,Gemma 4 26B (Google AI Studio),96.0,100.0,5903.0,96.91,97.38,48,2,0,50
+3,Qwen 3 32B (Groq),98.0,92.31,1037.0,99.63,96.62,49,1,0,50
+4,LLaMA 3.3 70B (Groq),88.0,69.23,376.0,100.0,84.77,44,6,0,50
+5,LLaMA 3 8B (Local),86.0,84.62,110571.0,38.44,76.07,43,7,0,50
+6,Phi-3 Mini 3.8B (Local),94.0,92.31,168341.0,6.17,75.93,47,3,0,50
+7,Mistral 7B (Local),88.0,92.31,179389.0,0.0,71.69,44,6,0,50

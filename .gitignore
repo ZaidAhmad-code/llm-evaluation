@@ -1,0 +1,30 @@
+# Environment variables — contains API keys, NEVER commit this
+.env
+.env.local
+.env.*
+
+# promptfoo cache
+.promptfoo/
+promptfoo_cache/
+
+# Node
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Raw results (large files, optional to exclude)
+# Comment these out if you want to include results in the repo
+# results/eval_results.json
+# results/eval_summary.csv
+
+# OS
+.DS_Store
+Thumbs.db
